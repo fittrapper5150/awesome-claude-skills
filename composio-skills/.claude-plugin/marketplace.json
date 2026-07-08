@@ -39,6 +39,12 @@
       "category": "business-marketing"
     },
     {
+      "name": "sales-pipeline-orchestrator",
+      "description": "Chains lead research, Apollo enrichment, and a GoHighLevel CRM push (with a Zapier webhook fallback) into one end-to-end sales pipeline, then drafts outreach for each qualified lead.",
+      "source": "./sales-pipeline-orchestrator",
+      "category": "business-marketing"
+    },
+    {
       "name": "content-research-writer",
       "description": "Assists in writing high-quality content by conducting research, adding citations, improving hooks, and providing section-by-section feedback.",
       "source": "./content-research-writer",
